@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Otaku Chess</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <div class="scroll-banner" id="leaderboard-banner">
+                <div class="scroll-text" id="marqueeText">
+                    Classement:...
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section id="addPlayers">
+                <h2>Ajouter des joueurs</h2>
+                <input type="text" id="playerName" placeholder="Nom du joueur"/>
+                <button onclick="addPlayer()">Ajouter</button>
+                <ul id="playerList"></ul>
+            </section>
+
+            <section id="matchList" style="display: none;">
+                <h2>Matchs Aller blitz 3 min</h2>
+                <div id="matchesContainer"></div> <br>
+                <h2>Matchs Retour Rapide 10 min </h2>
+                <div id="matchesContainer1"></div>
+            </section>
+
+            <section id="rankingSection">
+                <h2>Classement</h2>
+                <table id="rankingTable"></table>
+            </section>
+        </main>
+    </body>
+    <script src="script.js"></script>
+</html>
